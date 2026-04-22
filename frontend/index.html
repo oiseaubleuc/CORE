@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HOHO CORE - Cinematic Core</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main id="app" class="scene">
+      <div class="ambient-layer"></div>
+      <div class="noise-layer" aria-hidden="true"></div>
+      <canvas id="particleCanvas" class="particles" aria-hidden="true"></canvas>
+
+      <header class="hud" aria-label="System information">
+        <p class="hud-title">HOHO CORE</p>
+        <p id="clockText" class="hud-time">--:--</p>
+      </header>
+
+      <section class="core-stage" aria-label="HOHO CORE AI Presence">
+        <div id="coreVisual" class="core-visual state-idle">
+          <div class="screen-glow"></div>
+          <div class="energy-halo halo-a"></div>
+          <div class="energy-halo halo-b"></div>
+          <div class="energy-ring ring-a"></div>
+          <div class="energy-ring ring-b"></div>
+          <div class="energy-ring ring-c"></div>
+          <div class="core-center">
+            <span class="core-eye eye-left"></span>
+            <span class="core-eye eye-right"></span>
+          </div>
+        </div>
+
+        <p id="statusText" class="status-text">Idle</p>
+        <div class="voice-controls">
+          <button id="micButton" class="mic-button" type="button" aria-pressed="false">
+            Start Listening
+          </button>
+          <label class="continuous-toggle" for="continuousMode">
+            <input id="continuousMode" type="checkbox" />
+            Continuous
+          </label>
+        </div>
+      </section>
+
+      <section class="transcript-wrap" aria-label="Transcript">
+        <div id="conversationLog" class="conversation-log">
+          <article class="message core">
+            <p class="message-author">CORE</p>
+            <p class="message-text">Presence initialized.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
